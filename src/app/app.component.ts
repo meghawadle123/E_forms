@@ -7,4 +7,15 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'E_forms';
+
+  leaveTypeArr: string[] = [
+  'Casual Leave',
+  'Sick Leave',
+  'Earned Leave',
+  'Maternity Leave',
+  'Paternity Leave',
+  'Half Day Leave',
+  'Work From Home',
+  'Compensatory Leave'
+];
 }
